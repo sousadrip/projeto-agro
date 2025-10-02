@@ -1,4 +1,3 @@
-
 CREATE DATABASE IF NOT EXISTS agro_db;
 USE agro_db;
 
@@ -210,5 +209,3 @@ WHERE safra_id = 1;
 UPDATE Insumo
 SET preco = 160.00
 WHERE insumo_id = 1;
-
-
